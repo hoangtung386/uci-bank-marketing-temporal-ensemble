@@ -1,0 +1,56 @@
+{
+  "numeric": {
+    "age": [],
+    "balance": [
+      "NEEDS_SIGNED_LOG_OR_YEOJOHNSON"
+    ],
+    "day": [],
+    "campaign": [
+      "NEEDS_LOG1P_OR_QUANTILE"
+    ],
+    "pdays_valid": [
+      "CATEGORIZE_OR_QUANTILE_SEPARATE_INDICATOR"
+    ],
+    "previous": [
+      "NEEDS_LOG1P_OR_QUANTILE"
+    ]
+  },
+  "categorical": {
+    "job": [
+      "KEEP_RARE_LEVEL_DO_NOT_MERGE",
+      "KEEP_UNKNOWN_LEVEL_AND_FLAG"
+    ],
+    "marital": [],
+    "education": [
+      "KEEP_UNKNOWN_LEVEL_AND_FLAG"
+    ],
+    "default": [],
+    "housing": [],
+    "loan": [],
+    "contact": [
+      "KEEP_UNKNOWN_LEVEL_AND_FLAG"
+    ],
+    "month": [
+      "NEEDS_SMOOTHED_TE_OR_RARE_BIN",
+      "KEEP_RARE_LEVEL_DO_NOT_MERGE"
+    ],
+    "poutcome": [
+      "KEEP_UNKNOWN_LEVEL_AND_FLAG"
+    ]
+  },
+  "interactions": [
+    [
+      "poutcome",
+      "contact"
+    ],
+    [
+      "job",
+      "age_group"
+    ],
+    [
+      "campaign_bin",
+      "previous_bin"
+    ]
+  ],
+  "drift": {}
+}

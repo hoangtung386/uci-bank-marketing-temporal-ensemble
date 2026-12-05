@@ -1,0 +1,1485 @@
+{
+  "dataset": "bank_additional_full",
+  "setting": "A",
+  "fit_scope": "T2 train rows (years <= 2009 excluding last three 2009 months)",
+  "n_train": 38154,
+  "positive_rate_train": 0.08206216910415684,
+  "numeric": {
+    "age": {
+      "n": 38154,
+      "min": 17.0,
+      "p01": 23.0,
+      "p25": 32.0,
+      "p50": 38.0,
+      "p75": 47.0,
+      "p95": 57.0,
+      "p99": 61.0,
+      "max": 95.0,
+      "mean": 39.78392829061173,
+      "std": 9.731917161758295,
+      "skew": 0.5868831442056874,
+      "excess_kurtosis": 0.11573630925889766,
+      "pct_zero": 0.0,
+      "pct_negative": 0.0,
+      "pct_iqr_outlier": 0.004743932484143209,
+      "sentinel_share": 0.0,
+      "flags": []
+    },
+    "campaign": {
+      "n": 38154,
+      "min": 1.0,
+      "p01": 1.0,
+      "p25": 1.0,
+      "p50": 2.0,
+      "p75": 3.0,
+      "p95": 7.0,
+      "p99": 15.0,
+      "max": 56.0,
+      "mean": 2.6231587775855743,
+      "std": 2.84657697406407,
+      "skew": 4.672701218990168,
+      "excess_kurtosis": 35.29307527272882,
+      "pct_zero": 0.0,
+      "pct_negative": 0.0,
+      "pct_iqr_outlier": 0.06201184672642449,
+      "sentinel_share": 0.0,
+      "flags": [
+        "NEEDS_LOG1P_OR_QUANTILE"
+      ]
+    },
+    "pdays_valid": {
+      "n": 558,
+      "min": 0.0,
+      "p01": 0.5700000000000003,
+      "p25": 3.0,
+      "p50": 4.0,
+      "p75": 6.0,
+      "p95": 13.0,
+      "p99": 15.0,
+      "max": 16.0,
+      "mean": 5.360215053763441,
+      "std": 3.688157761484321,
+      "skew": 1.150532895866049,
+      "excess_kurtosis": 0.21301983368536526,
+      "pct_zero": 0.010752688172043012,
+      "pct_negative": 0.0,
+      "pct_iqr_outlier": 0.14516129032258066,
+      "sentinel_share": 0.9853750589715364,
+      "flags": [
+        "NEEDS_LOG1P_OR_QUANTILE",
+        "CATEGORIZE_OR_QUANTILE_SEPARATE_INDICATOR"
+      ]
+    },
+    "previous": {
+      "n": 38154,
+      "min": 0.0,
+      "p01": 0.0,
+      "p25": 0.0,
+      "p50": 0.0,
+      "p75": 0.0,
+      "p95": 1.0,
+      "p99": 1.0,
+      "max": 4.0,
+      "mean": 0.11212454788488756,
+      "std": 0.3429873488140686,
+      "skew": 3.2170940873417817,
+      "excess_kurtosis": 11.436197325780533,
+      "pct_zero": 0.8962625150705037,
+      "pct_negative": 0.0,
+      "pct_iqr_outlier": 0.10373748492949625,
+      "sentinel_share": 0.0,
+      "flags": [
+        "NEEDS_LOG1P_OR_QUANTILE"
+      ]
+    },
+    "emp.var.rate": {
+      "n": 38154,
+      "min": -3.4,
+      "p01": -2.9,
+      "p25": -1.8,
+      "p50": 1.1,
+      "p75": 1.4,
+      "p95": 1.4,
+      "p99": 1.4,
+      "max": 1.4,
+      "mean": 0.25698222991036324,
+      "std": 1.4789511625255716,
+      "skew": -0.8988271158752994,
+      "excess_kurtosis": -0.8227271519852688,
+      "pct_zero": 0.0,
+      "pct_negative": 0.37104890706085863,
+      "pct_iqr_outlier": 0.0,
+      "sentinel_share": 0.0,
+      "flags": []
+    },
+    "cons.price.idx": {
+      "n": 38154,
+      "min": 92.201,
+      "p01": 92.201,
+      "p25": 93.075,
+      "p50": 93.444,
+      "p75": 93.994,
+      "p95": 94.465,
+      "p99": 94.465,
+      "max": 94.465,
+      "mean": 93.57533144624418,
+      "std": 0.5608937826950032,
+      "skew": -0.20933070809155363,
+      "excess_kurtosis": -0.8016670062347373,
+      "pct_zero": 0.0,
+      "pct_negative": 0.0,
+      "pct_iqr_outlier": 0.0,
+      "sentinel_share": 0.0,
+      "flags": []
+    },
+    "cons.conf.idx": {
+      "n": 38154,
+      "min": -50.0,
+      "p01": -47.1,
+      "p25": -42.7,
+      "p50": -41.8,
+      "p75": -36.4,
+      "p95": -36.1,
+      "p99": -31.4,
+      "max": -29.8,
+      "mean": -40.82280232740997,
+      "std": 4.278841345983582,
+      "skew": 0.16841611832892067,
+      "excess_kurtosis": -0.9041742215029323,
+      "pct_zero": 0.0,
+      "pct_negative": 1.0,
+      "pct_iqr_outlier": 0.0,
+      "sentinel_share": 0.0,
+      "flags": []
+    },
+    "euribor3m": {
+      "n": 38154,
+      "min": 0.739,
+      "p01": 0.843,
+      "p25": 1.415,
+      "p50": 4.858,
+      "p75": 4.962,
+      "p95": 4.966,
+      "p99": 4.968,
+      "max": 5.045,
+      "mean": 3.846868558997746,
+      "std": 1.5986462090703646,
+      "skew": -0.9573315475064164,
+      "excess_kurtosis": -0.9925001324248535,
+      "pct_zero": 0.0,
+      "pct_negative": 0.0,
+      "pct_iqr_outlier": 0.0,
+      "sentinel_share": 0.0,
+      "flags": []
+    },
+    "nr.employed": {
+      "n": 38154,
+      "min": 5017.5,
+      "p01": 5076.2,
+      "p25": 5099.1,
+      "p50": 5195.8,
+      "p75": 5228.1,
+      "p95": 5228.1,
+      "p99": 5228.1,
+      "max": 5228.1,
+      "mean": 5180.471649106254,
+      "std": 56.136385693480364,
+      "skew": -0.868656410325658,
+      "excess_kurtosis": -0.7751924819442895,
+      "pct_zero": 0.0,
+      "pct_negative": 0.0,
+      "pct_iqr_outlier": 0.0,
+      "sentinel_share": 0.0,
+      "flags": []
+    }
+  },
+  "categorical": {
+    "job": {
+      "cardinality": 12,
+      "rare_levels_noise": {},
+      "rare_levels_signal": {
+        "unknown": 301
+      },
+      "unknown_share": 0.00788908109241495,
+      "cramers_v": 0.0929308404979099,
+      "information_value": 0.08990475128428259,
+      "woe": {
+        "admin.": -0.14476808717013726,
+        "blue-collar": 0.3187091514954586,
+        "entrepreneur": 0.0443387729008133,
+        "housemaid": 0.30063535978621747,
+        "management": 0.0032050395960651562,
+        "retired": -0.709790122740218,
+        "self-employed": -0.033607994586923436,
+        "services": 0.22376884813372946,
+        "student": -1.1585304478060172,
+        "technician": 0.04049661607492963,
+        "unemployed": -0.08978199533927365,
+        "unknown": 0.0595082775835919
+      },
+      "flags": [
+        "KEEP_RARE_LEVEL_DO_NOT_MERGE",
+        "KEEP_UNKNOWN_LEVEL_AND_FLAG"
+      ]
+    },
+    "marital": {
+      "cardinality": 4,
+      "rare_levels_noise": {},
+      "rare_levels_signal": {},
+      "unknown_share": 0.001965717880169838,
+      "cramers_v": 0.045592554653073644,
+      "information_value": 0.026088084374040085,
+      "woe": {
+        "divorced": 0.1236049864240783,
+        "married": 0.10370397727479648,
+        "single": -0.24157434393416377,
+        "unknown": -0.46816093119770263
+      },
+      "flags": [
+        "KEEP_UNKNOWN_LEVEL_AND_FLAG"
+      ]
+    },
+    "education": {
+      "cardinality": 8,
+      "rare_levels_noise": {
+        "illiterate": 18
+      },
+      "rare_levels_signal": {},
+      "unknown_share": 0.03973371075116633,
+      "cramers_v": 0.04623238725509461,
+      "information_value": 0.027837160905607446,
+      "woe": {
+        "basic.4y": 0.22097982818846013,
+        "basic.6y": 0.1389981184458492,
+        "basic.9y": 0.22969556789801998,
+        "high.school": 0.028826333003105883,
+        "illiterate": -1.243418765927621,
+        "professional.course": 0.02084374928985135,
+        "university.degree": -0.2029698023725514,
+        "unknown": -0.10763754202716075
+      },
+      "flags": [
+        "NEEDS_SMOOTHED_TE_OR_RARE_BIN",
+        "KEEP_UNKNOWN_LEVEL_AND_FLAG"
+      ]
+    },
+    "default": {
+      "cardinality": 3,
+      "rare_levels_noise": {
+        "yes": 3
+      },
+      "rare_levels_signal": {},
+      "unknown_share": 0.2235938564763852,
+      "cramers_v": 0.06815283376966533,
+      "information_value": 0.07384366813812569,
+      "woe": {
+        "no": -0.12612097913572687,
+        "unknown": 0.5887387871486744,
+        "yes": -0.4683062597602873
+      },
+      "flags": [
+        "NEEDS_SMOOTHED_TE_OR_RARE_BIN",
+        "KEEP_UNKNOWN_LEVEL_AND_FLAG"
+      ]
+    },
+    "housing": {
+      "cardinality": 3,
+      "rare_levels_noise": {},
+      "rare_levels_signal": {},
+      "unknown_share": 0.023876919851129632,
+      "cramers_v": 0.011570062399638722,
+      "information_value": 0.0017662490420540325,
+      "woe": {
+        "no": 0.03396429746547203,
+        "unknown": 0.1614092066372777,
+        "yes": -0.035498168729385673
+      },
+      "flags": [
+        "KEEP_UNKNOWN_LEVEL_AND_FLAG"
+      ]
+    },
+    "loan": {
+      "cardinality": 3,
+      "rare_levels_noise": {},
+      "rare_levels_signal": {},
+      "unknown_share": 0.023876919851129632,
+      "cramers_v": 0.0073519274016859626,
+      "information_value": 0.0007061738607588996,
+      "woe": {
+        "no": -0.008240424694731324,
+        "unknown": 0.1614092066372777,
+        "yes": 0.021192782972978212
+      },
+      "flags": [
+        "KEEP_UNKNOWN_LEVEL_AND_FLAG"
+      ]
+    },
+    "contact": {
+      "cardinality": 2,
+      "rare_levels_noise": {},
+      "rare_levels_signal": {},
+      "unknown_share": 0.0,
+      "cramers_v": 0.10977742971711082,
+      "information_value": 0.1846212727235333,
+      "woe": {
+        "cellular": -0.27898182588286485,
+        "telephone": 0.6720493075557992
+      },
+      "flags": []
+    },
+    "month": {
+      "cardinality": 10,
+      "rare_levels_noise": {
+        "dec": 10
+      },
+      "rare_levels_signal": {
+        "mar": 282,
+        "sep": 267
+      },
+      "unknown_share": 0.0,
+      "cramers_v": 0.20542362543131443,
+      "information_value": 0.32541676713530887,
+      "woe": {
+        "apr": -0.896521489306378,
+        "aug": -0.1003037400479167,
+        "dec": -0.5673729486734856,
+        "jul": 0.1892162397738195,
+        "jun": -0.08605669539610684,
+        "mar": -2.2003859373591834,
+        "may": 0.4042708438863403,
+        "nov": 0.4764427772873061,
+        "oct": -2.9240252629378074,
+        "sep": -1.9968394816585853
+      },
+      "flags": [
+        "NEEDS_SMOOTHED_TE_OR_RARE_BIN",
+        "KEEP_RARE_LEVEL_DO_NOT_MERGE"
+      ]
+    },
+    "day_of_week": {
+      "cardinality": 5,
+      "rare_levels_noise": {},
+      "rare_levels_signal": {},
+      "unknown_share": 0.0,
+      "cramers_v": 0.014916894933797045,
+      "information_value": 0.00298529785342076,
+      "woe": {
+        "fri": 0.0158308652162389,
+        "mon": 0.09337846006908325,
+        "thu": -0.06533531866309839,
+        "tue": 0.001623503436805385,
+        "wed": -0.03856908035688218
+      },
+      "flags": []
+    },
+    "poutcome": {
+      "cardinality": 3,
+      "rare_levels_noise": {},
+      "rare_levels_signal": {},
+      "unknown_share": 0.0,
+      "cramers_v": 0.17358039614354284,
+      "information_value": 0.18179715631010482,
+      "woe": {
+        "failure": -0.11530632195495151,
+        "nonexistent": 0.09778365930990321,
+        "success": -2.3530118414977865
+      },
+      "flags": []
+    }
+  },
+  "nonlinearity": {
+    "age": {
+      "bins": [
+        {
+          "bin": "(-0.001, 25.0]",
+          "n": 1386,
+          "rate": 0.1479076479076479
+        },
+        {
+          "bin": "(25.0, 35.0]",
+          "n": 13766,
+          "rate": 0.09007700130756938
+        },
+        {
+          "bin": "(35.0, 45.0]",
+          "n": 12308,
+          "rate": 0.06646083847903803
+        },
+        {
+          "bin": "(45.0, 55.0]",
+          "n": 7840,
+          "rate": 0.06517857142857143
+        },
+        {
+          "bin": "(55.0, 65.0]",
+          "n": 2599,
+          "rate": 0.10196229318968834
+        },
+        {
+          "bin": "(65.0, 120.0]",
+          "n": 255,
+          "rate": 0.3607843137254902
+        }
+      ],
+      "shape": "U_SHAPE"
+    },
+    "campaign": {
+      "bins": [
+        {
+          "bin": "(-0.001, 1.0]",
+          "n": 16020,
+          "rate": 0.09238451935081149
+        },
+        {
+          "bin": "(1.0, 2.0]",
+          "n": 9779,
+          "rate": 0.08313733510583904
+        },
+        {
+          "bin": "(2.0, 3.0]",
+          "n": 5014,
+          "rate": 0.07897885919425608
+        },
+        {
+          "bin": "(3.0, 5.0]",
+          "n": 4035,
+          "rate": 0.06988847583643122
+        },
+        {
+          "bin": "(5.0, 10.0]",
+          "n": 2439,
+          "rate": 0.05453054530545305
+        },
+        {
+          "bin": "(10.0, inf]",
+          "n": 867,
+          "rate": 0.031141868512110725
+        }
+      ],
+      "shape": "MONOTONE_DECREASING"
+    },
+    "euribor3m": {
+      "bins": [
+        {
+          "bin": "(0.738, 1.27]",
+          "n": 3885,
+          "rate": 0.23577863577863578
+        },
+        {
+          "bin": "(1.27, 1.354]",
+          "n": 3839,
+          "rate": 0.08022922636103152
+        },
+        {
+          "bin": "(1.354, 4.076]",
+          "n": 4252,
+          "rate": 0.15428033866415805
+        },
+        {
+          "bin": "(4.076, 4.856]",
+          "n": 4177,
+          "rate": 0.03950203495331578
+        },
+        {
+          "bin": "(4.856, 4.858]",
+          "n": 3601,
+          "rate": 0.028047764509858374
+        },
+        {
+          "bin": "(4.858, 4.866]",
+          "n": 3437,
+          "rate": 0.043642711667151585
+        },
+        {
+          "bin": "(4.866, 4.961]",
+          "n": 5172,
+          "rate": 0.05723124516627997
+        },
+        {
+          "bin": "(4.961, 4.962]",
+          "n": 2613,
+          "rate": 0.05510907003444317
+        },
+        {
+          "bin": "(4.962, 4.964]",
+          "n": 3662,
+          "rate": 0.049426542872747135
+        },
+        {
+          "bin": "(4.964, 5.045]",
+          "n": 3516,
+          "rate": 0.0608646188850967
+        }
+      ],
+      "shape": "U_SHAPE"
+    },
+    "pdays_valid": {
+      "bins": [
+        {
+          "bin": "(-0.001, 2.0]",
+          "n": 67,
+          "rate": 0.4626865671641791
+        },
+        {
+          "bin": "(2.0, 3.0]",
+          "n": 194,
+          "rate": 0.5463917525773195
+        },
+        {
+          "bin": "(3.0, 4.0]",
+          "n": 78,
+          "rate": 0.47435897435897434
+        },
+        {
+          "bin": "(4.0, 6.0]",
+          "n": 86,
+          "rate": 0.4418604651162791
+        },
+        {
+          "bin": "(6.0, 9.0]",
+          "n": 26,
+          "rate": 0.38461538461538464
+        },
+        {
+          "bin": "(9.0, 12.0]",
+          "n": 74,
+          "rate": 0.32432432432432434
+        },
+        {
+          "bin": "(12.0, 16.0]",
+          "n": 33,
+          "rate": 0.6363636363636364
+        },
+        {
+          "bin": "missing",
+          "n": 37596,
+          "rate": 0.07617831684221726
+        }
+      ],
+      "shape": "monotone_or_flat"
+    }
+  },
+  "interaction_scan": {
+    "pairs": [
+      {
+        "pair": [
+          "poutcome",
+          "contact"
+        ],
+        "mi_joint": 0.013214071896136268,
+        "mi_best_single": 0.008057561541990412,
+        "mi_gain": 0.005156510354145856,
+        "flag": "ADD_INTERACTION"
+      },
+      {
+        "pair": [
+          "job",
+          "age_group"
+        ],
+        "mi_joint": 0.007036234246897481,
+        "mi_best_single": 0.004173090421503342,
+        "mi_gain": 0.0028631438253941396,
+        "flag": "ADD_INTERACTION"
+      },
+      {
+        "pair": [
+          "campaign_bin",
+          "previous_bin"
+        ],
+        "mi_joint": 0.004003613109581158,
+        "mi_best_single": 0.0028945592581291536,
+        "mi_gain": 0.0011090538514520044,
+        "flag": "ADD_INTERACTION"
+      },
+      {
+        "pair": [
+          "euribor_regime",
+          "poutcome"
+        ],
+        "mi_joint": 0.02574442145673374,
+        "mi_best_single": 0.021334514449195898,
+        "mi_gain": 0.004409907007537843,
+        "flag": "ADD_INTERACTION"
+      }
+    ]
+  },
+  "collinearity": {
+    "pearson": {
+      "age": {
+        "age": 1.0,
+        "campaign": 0.009,
+        "pdays_valid": -0.0323,
+        "previous": -0.0087,
+        "emp.var.rate": 0.047,
+        "cons.price.idx": 0.0191,
+        "cons.conf.idx": 0.1197,
+        "euribor3m": 0.0613,
+        "nr.employed": 0.0487
+      },
+      "campaign": {
+        "age": 0.009,
+        "campaign": 1.0,
+        "pdays_valid": 0.1,
+        "previous": -0.0716,
+        "emp.var.rate": 0.136,
+        "cons.price.idx": 0.1367,
+        "cons.conf.idx": 0.0063,
+        "euribor3m": 0.1166,
+        "nr.employed": 0.1314
+      },
+      "pdays_valid": {
+        "age": -0.0323,
+        "campaign": 0.1,
+        "pdays_valid": 1.0,
+        "previous": -0.0438,
+        "emp.var.rate": 0.0458,
+        "cons.price.idx": -0.056,
+        "cons.conf.idx": -0.0609,
+        "euribor3m": -0.0674,
+        "nr.employed": 0.0344
+      },
+      "previous": {
+        "age": -0.0087,
+        "campaign": -0.0716,
+        "pdays_valid": -0.0438,
+        "previous": 1.0,
+        "emp.var.rate": -0.4396,
+        "cons.price.idx": -0.3984,
+        "cons.conf.idx": -0.1883,
+        "euribor3m": -0.4308,
+        "nr.employed": -0.4129
+      },
+      "emp.var.rate": {
+        "age": 0.047,
+        "campaign": 0.136,
+        "pdays_valid": 0.0458,
+        "previous": -0.4396,
+        "emp.var.rate": 1.0,
+        "cons.price.idx": 0.8566,
+        "cons.conf.idx": 0.4248,
+        "euribor3m": 0.9809,
+        "nr.employed": 0.9684
+      },
+      "cons.price.idx": {
+        "age": 0.0191,
+        "campaign": 0.1367,
+        "pdays_valid": -0.056,
+        "previous": -0.3984,
+        "emp.var.rate": 0.8566,
+        "cons.price.idx": 1.0,
+        "cons.conf.idx": 0.2256,
+        "euribor3m": 0.8278,
+        "nr.employed": 0.7849
+      },
+      "cons.conf.idx": {
+        "age": 0.1197,
+        "campaign": 0.0063,
+        "pdays_valid": -0.0609,
+        "previous": -0.1883,
+        "emp.var.rate": 0.4248,
+        "cons.price.idx": 0.2256,
+        "cons.conf.idx": 1.0,
+        "euribor3m": 0.5012,
+        "nr.employed": 0.3589
+      },
+      "euribor3m": {
+        "age": 0.0613,
+        "campaign": 0.1166,
+        "pdays_valid": -0.0674,
+        "previous": -0.4308,
+        "emp.var.rate": 0.9809,
+        "cons.price.idx": 0.8278,
+        "cons.conf.idx": 0.5012,
+        "euribor3m": 1.0,
+        "nr.employed": 0.968
+      },
+      "nr.employed": {
+        "age": 0.0487,
+        "campaign": 0.1314,
+        "pdays_valid": 0.0344,
+        "previous": -0.4129,
+        "emp.var.rate": 0.9684,
+        "cons.price.idx": 0.7849,
+        "cons.conf.idx": 0.3589,
+        "euribor3m": 0.968,
+        "nr.employed": 1.0
+      }
+    },
+    "spearman": {
+      "age": {
+        "age": 1.0,
+        "campaign": 0.0045,
+        "pdays_valid": -0.0367,
+        "previous": -0.0205,
+        "emp.var.rate": 0.0588,
+        "cons.price.idx": 0.0686,
+        "cons.conf.idx": 0.119,
+        "euribor3m": 0.0733,
+        "nr.employed": 0.0609
+      },
+      "campaign": {
+        "age": 0.0045,
+        "campaign": 1.0,
+        "pdays_valid": 0.0813,
+        "previous": -0.0747,
+        "emp.var.rate": 0.1473,
+        "cons.price.idx": 0.1057,
+        "cons.conf.idx": 0.0178,
+        "euribor3m": 0.1235,
+        "nr.employed": 0.1278
+      },
+      "pdays_valid": {
+        "age": -0.0367,
+        "campaign": 0.0813,
+        "pdays_valid": 1.0,
+        "previous": -0.0216,
+        "emp.var.rate": 0.0917,
+        "cons.price.idx": -0.1654,
+        "cons.conf.idx": -0.0147,
+        "euribor3m": -0.0025,
+        "nr.employed": 0.0917
+      },
+      "previous": {
+        "age": -0.0205,
+        "campaign": -0.0747,
+        "pdays_valid": -0.0216,
+        "previous": 1.0,
+        "emp.var.rate": -0.411,
+        "cons.price.idx": -0.3976,
+        "cons.conf.idx": -0.2287,
+        "euribor3m": -0.3944,
+        "nr.employed": -0.3647
+      },
+      "emp.var.rate": {
+        "age": 0.0588,
+        "campaign": 0.1473,
+        "pdays_valid": 0.0917,
+        "previous": -0.411,
+        "emp.var.rate": 1.0,
+        "cons.price.idx": 0.7,
+        "cons.conf.idx": 0.3617,
+        "euribor3m": 0.9469,
+        "nr.employed": 0.9608
+      },
+      "cons.price.idx": {
+        "age": 0.0686,
+        "campaign": 0.1057,
+        "pdays_valid": -0.1654,
+        "previous": -0.3976,
+        "emp.var.rate": 0.7,
+        "cons.price.idx": 1.0,
+        "cons.conf.idx": 0.3943,
+        "euribor3m": 0.5916,
+        "nr.employed": 0.585
+      },
+      "cons.conf.idx": {
+        "age": 0.119,
+        "campaign": 0.0178,
+        "pdays_valid": -0.0147,
+        "previous": -0.2287,
+        "emp.var.rate": 0.3617,
+        "cons.price.idx": 0.3943,
+        "cons.conf.idx": 1.0,
+        "euribor3m": 0.4164,
+        "nr.employed": 0.2912
+      },
+      "euribor3m": {
+        "age": 0.0733,
+        "campaign": 0.1235,
+        "pdays_valid": -0.0025,
+        "previous": -0.3944,
+        "emp.var.rate": 0.9469,
+        "cons.price.idx": 0.5916,
+        "cons.conf.idx": 0.4164,
+        "euribor3m": 1.0,
+        "nr.employed": 0.9114
+      },
+      "nr.employed": {
+        "age": 0.0609,
+        "campaign": 0.1278,
+        "pdays_valid": 0.0917,
+        "previous": -0.3647,
+        "emp.var.rate": 0.9608,
+        "cons.price.idx": 0.585,
+        "cons.conf.idx": 0.2912,
+        "euribor3m": 0.9114,
+        "nr.employed": 1.0
+      }
+    },
+    "vif": {
+      "age": 1.0165582419912351,
+      "campaign": 1.0307145734852199,
+      "pdays_valid": 1.0203705562748273,
+      "previous": 1.2612363987851611,
+      "emp.var.rate": 41.94671004533859,
+      "cons.price.idx": 6.012065136479908,
+      "cons.conf.idx": 3.02047537346671,
+      "euribor3m": 59.72980339778055,
+      "nr.employed": 36.77960385680322
+    },
+    "mutual_info_with_y": {
+      "euribor3m": 0.035882606818922635,
+      "cons.conf.idx": 0.03341973098047757,
+      "cons.price.idx": 0.0329285754224391,
+      "nr.employed": 0.02847704879048596,
+      "emp.var.rate": 0.02614824502987423,
+      "pdays_valid": 0.01499253614307694,
+      "month": 0.013596850351911084,
+      "poutcome": 0.008057561541990412,
+      "contact": 0.0065572629216974,
+      "age": 0.005699849260702994,
+      "previous": 0.0037150949997102334,
+      "job": 0.0035904060881145686,
+      "campaign": 0.003052162476442355,
+      "default": 0.0026066682990262377,
+      "education": 0.0010477745654320387,
+      "marital": 0.000996940073178677,
+      "day_of_week": 0.00011212884750785856,
+      "housing": 6.78998927322004e-05,
+      "loan": 2.80785391226189e-05
+    }
+  },
+  "drift": {
+    "pairs": {
+      "2008_vs_2009": {
+        "numeric": {
+          "age": {
+            "ks": 0.09240372303752586,
+            "psi": 0.0992251893426448
+          },
+          "campaign": {
+            "ks": 0.09368002889129656,
+            "psi": 0.05042825775850228
+          },
+          "previous": {
+            "ks": 0.29482090679273776,
+            "psi": 0.0
+          },
+          "emp.var.rate": {
+            "ks": 1.0,
+            "psi": 16.736392004656633
+          },
+          "cons.price.idx": {
+            "ks": 0.9996388587937883,
+            "psi": 15.841741058409095
+          },
+          "cons.conf.idx": {
+            "ks": 0.745979020979021,
+            "psi": 8.845493712705887
+          },
+          "euribor3m": {
+            "ks": 1.0,
+            "psi": 8.720470504938694
+          },
+          "nr.employed": {
+            "ks": 1.0,
+            "psi": 16.535181715386763
+          },
+          "pdays_valid": {
+            "ks": 0.24238410596026494,
+            "psi": 0.6945014560957345
+          }
+        },
+        "categorical": {
+          "job": {
+            "tvd": 0.07418579073508651
+          },
+          "marital": {
+            "tvd": 0.09597861059128664
+          },
+          "education": {
+            "tvd": 0.03922896352473817
+          },
+          "default": {
+            "tvd": 0.13917930660888403
+          },
+          "housing": {
+            "tvd": 0.06145186972651762
+          },
+          "loan": {
+            "tvd": 0.003088578088578051
+          },
+          "contact": {
+            "tvd": 0.4129263928559703
+          },
+          "month": {
+            "tvd": 0.5402918677566564
+          },
+          "day_of_week": {
+            "tvd": 0.05128123050658262
+          },
+          "poutcome": {
+            "tvd": 0.2948209067927378
+          }
+        },
+        "adversarial_auc_full": 1.0,
+        "adversarial_top_features_full": {
+          "emp.var.rate": 370906.5755776763,
+          "age": 5.96710669841587e-11,
+          "euribor3m": 4.482252299945256e-12,
+          "campaign": 2.5345205205834447e-12,
+          "default": 9.166004569322798e-13,
+          "cons.conf.idx": 4.690914299258032e-13,
+          "poutcome": 2.28928312700131e-13,
+          "cons.price.idx": 7.033520205832822e-14,
+          "pdays_valid": 4.008598829243962e-14,
+          "loan": 1.8429751469037437e-14
+        },
+        "adversarial_auc_no_macro": 0.9821852651515152,
+        "adversarial_top_features_no_macro": {
+          "month": 130145.90407297015,
+          "contact": 125980.27411150932,
+          "previous": 25205.50356310606,
+          "age": 16247.398509800434,
+          "campaign": 4427.367197930813,
+          "default": 4114.186032086611,
+          "job": 3627.0447796285152,
+          "pdays_valid": 1670.8374245762825,
+          "marital": 1568.0338636636734,
+          "housing": 1118.7556782960892
+        }
+      },
+      "2008_vs_2010": {
+        "numeric": {
+          "age": {
+            "ks": 0.16533107593757201,
+            "psi": 0.38813685437857814
+          },
+          "campaign": {
+            "ks": 0.12935319925834443,
+            "psi": 0.1339345673698003
+          },
+          "previous": {
+            "ks": 0.5638712442104221,
+            "psi": 0.0
+          },
+          "emp.var.rate": {
+            "ks": 1.0,
+            "psi": 16.736392004656633
+          },
+          "cons.price.idx": {
+            "ks": 0.5261962144399626,
+            "psi": 1.9895503042745797
+          },
+          "cons.conf.idx": {
+            "ks": 0.37143383587764156,
+            "psi": 4.63188977352135
+          },
+          "euribor3m": {
+            "ks": 1.0,
+            "psi": 8.720470504938694
+          },
+          "nr.employed": {
+            "ks": 1.0,
+            "psi": 16.535181715386763
+          },
+          "pdays_valid": {
+            "ks": 0.3763546798029557,
+            "psi": 0.7272711322633024
+          }
+        },
+        "categorical": {
+          "job": {
+            "tvd": 0.28173783675364594
+          },
+          "marital": {
+            "tvd": 0.16690461976463697
+          },
+          "education": {
+            "tvd": 0.1439759435735291
+          },
+          "default": {
+            "tvd": 0.23847754238671162
+          },
+          "housing": {
+            "tvd": 0.04914300033587188
+          },
+          "loan": {
+            "tvd": 0.008910817074082394
+          },
+          "contact": {
+            "tvd": 0.30673649431913297
+          },
+          "month": {
+            "tvd": 0.45676402738776983
+          },
+          "day_of_week": {
+            "tvd": 0.04277449100674163
+          },
+          "poutcome": {
+            "tvd": 0.5638712442104221
+          }
+        },
+        "adversarial_auc_full": 1.0,
+        "adversarial_top_features_full": {
+          "emp.var.rate": 128859.59105995297,
+          "age": 1.7140197338084674e-11,
+          "campaign": 1.489108096421796e-12,
+          "euribor3m": 7.122195603433767e-13,
+          "pdays_valid": 8.884567507230388e-14,
+          "cons.price.idx": 2.9785191705954584e-14,
+          "housing": 1.6209305472726683e-14,
+          "default": 1.604276764490183e-14,
+          "marital": 1.176836398161732e-14,
+          "previous": 1.0783040172105406e-14
+        },
+        "adversarial_auc_no_macro": 0.975591124068675,
+        "adversarial_top_features_no_macro": {
+          "previous": 53820.316505759954,
+          "month": 30371.39707303047,
+          "age": 10496.470007941127,
+          "contact": 4957.782698631287,
+          "campaign": 2272.1815840750933,
+          "default": 2087.9029429107904,
+          "job": 1624.9123814553022,
+          "marital": 1500.8787576556206,
+          "housing": 833.2794070243835,
+          "loan": 533.8524802327156
+        }
+      },
+      "2009_vs_2010": {
+        "numeric": {
+          "age": {
+            "ks": 0.12024013401564426,
+            "psi": 0.18535914643076126
+          },
+          "campaign": {
+            "ks": 0.04661647875933583,
+            "psi": 0.017164792036492467
+          },
+          "previous": {
+            "ks": 0.2690503374176843,
+            "psi": 0.2995081428176003
+          },
+          "emp.var.rate": {
+            "ks": 0.6841593780369291,
+            "psi": 0.7272051521459908
+          },
+          "cons.price.idx": {
+            "ks": 1.0,
+            "psi": 1.5014437008906987
+          },
+          "cons.conf.idx": {
+            "ks": 0.6471573494532679,
+            "psi": 9.05028298366504
+          },
+          "euribor3m": {
+            "ks": 0.8140734265734266,
+            "psi": 6.901739401883023
+          },
+          "nr.employed": {
+            "ks": 1.0,
+            "psi": 10.327820275812133
+          },
+          "pdays_valid": {
+            "ks": 0.23822790591459236,
+            "psi": 0.32438943146316
+          }
+        },
+        "categorical": {
+          "job": {
+            "tvd": 0.24082796455245437
+          },
+          "marital": {
+            "tvd": 0.07867379219420034
+          },
+          "education": {
+            "tvd": 0.16482310206800005
+          },
+          "default": {
+            "tvd": 0.0992982357778276
+          },
+          "housing": {
+            "tvd": 0.013343544210891132
+          },
+          "loan": {
+            "tvd": 0.011999395162660445
+          },
+          "contact": {
+            "tvd": 0.10618989853683733
+          },
+          "month": {
+            "tvd": 0.5488028977824896
+          },
+          "day_of_week": {
+            "tvd": 0.034571126152758785
+          },
+          "poutcome": {
+            "tvd": 0.26905033741768436
+          }
+        },
+        "adversarial_auc_full": 1.0,
+        "adversarial_top_features_full": {
+          "cons.price.idx": 118218.78928288817,
+          "age": 1.7262398543470382e-11,
+          "pdays_valid": 1.8787018371066158e-12,
+          "euribor3m": 9.629611208268011e-13,
+          "cons.conf.idx": 2.5425791627571374e-13,
+          "campaign": 7.308865607339641e-14,
+          "previous": 3.9635817601819016e-14,
+          "loan": 3.552710078910475e-15,
+          "housing": 2.2204500197172533e-15,
+          "default": 1.7763600157738027e-15
+        },
+        "adversarial_auc_no_macro": 0.9190639929798092,
+        "adversarial_top_features_no_macro": {
+          "month": 30032.362113445997,
+          "age": 9891.677542328835,
+          "previous": 8093.83605530858,
+          "pdays_valid": 7601.613254249096,
+          "campaign": 2729.475511223078,
+          "job": 2651.2271980047226,
+          "contact": 1943.4878903329372,
+          "marital": 1174.8893150091171,
+          "poutcome": 1151.0037803053856,
+          "education": 955.2369397878647
+        }
+      },
+      "<=2009_vs_2010": {
+        "numeric": {
+          "age": {
+            "ks": 0.15214834208664296,
+            "psi": 0.291602586490693
+          },
+          "campaign": {
+            "ks": 0.10408284959779968,
+            "psi": 0.0921631715331932
+          },
+          "previous": {
+            "ks": 0.47767775651021965,
+            "psi": 1.1602666589659203
+          },
+          "emp.var.rate": {
+            "ks": 0.7076411960132891,
+            "psi": 7.6710744862238
+          },
+          "cons.price.idx": {
+            "ks": 0.5723781360231289,
+            "psi": 3.777586372377275
+          },
+          "cons.conf.idx": {
+            "ks": 0.45204403253762526,
+            "psi": 7.438980406063635
+          },
+          "euribor3m": {
+            "ks": 0.9456427293636596,
+            "psi": 8.364023747539132
+          },
+          "nr.employed": {
+            "ks": 1.0,
+            "psi": 9.934078370493271
+          },
+          "pdays_valid": {
+            "ks": 0.24434744652989965,
+            "psi": 0.33745109231521714
+          }
+        },
+        "categorical": {
+          "job": {
+            "tvd": 0.26211233790730704
+          },
+          "marital": {
+            "tvd": 0.1391148639368857
+          },
+          "education": {
+            "tvd": 0.1480948730118165
+          },
+          "default": {
+            "tvd": 0.19778724676683856
+          },
+          "housing": {
+            "tvd": 0.03143820267693077
+          },
+          "loan": {
+            "tvd": 0.009813790070078647
+          },
+          "contact": {
+            "tvd": 0.18601382796921473
+          },
+          "month": {
+            "tvd": 0.36920156255704434
+          },
+          "day_of_week": {
+            "tvd": 0.03810792909036857
+          },
+          "poutcome": {
+            "tvd": 0.4776777565102197
+          }
+        },
+        "adversarial_auc_full": 1.0,
+        "adversarial_top_features_full": {
+          "nr.employed": 128859.59105995297,
+          "age": 1.9022976967321463e-11,
+          "euribor3m": 9.554519667887508e-13,
+          "cons.price.idx": 2.576175924817834e-13,
+          "campaign": 1.3513239191628075e-13,
+          "pdays_valid": 9.501176012312299e-14,
+          "emp.var.rate": 1.90975715905461e-14,
+          "housing": 1.443294545695288e-14,
+          "previous": 1.0783040172105406e-14,
+          "cons.conf.idx": 5.29524030921569e-15
+        },
+        "adversarial_auc_no_macro": 0.9394556041464205,
+        "adversarial_top_features_no_macro": {
+          "previous": 22511.889160215855,
+          "month": 21107.447784751654,
+          "age": 11601.993527144194,
+          "pdays_valid": 11356.333652079105,
+          "job": 2710.5943217277527,
+          "campaign": 2312.971791446209,
+          "contact": 2269.0580337047577,
+          "default": 2117.07143381238,
+          "marital": 1566.7969507575035,
+          "education": 1300.90580239892
+        }
+      }
+    },
+    "year_trajectories": {
+      "age": {
+        "by_year": {
+          "2008": {
+            "median": 39.0,
+            "p25": 33.0,
+            "p75": 47.0,
+            "p05": 27.0,
+            "p95": 57.0
+          },
+          "2009": {
+            "median": 36.0,
+            "p25": 31.0,
+            "p75": 45.0,
+            "p05": 25.0,
+            "p95": 61.0
+          },
+          "2010": {
+            "median": 36.0,
+            "p25": 30.0,
+            "p75": 52.0,
+            "p05": 23.0,
+            "p95": 75.0
+          }
+        },
+        "flags": []
+      },
+      "campaign": {
+        "by_year": {
+          "2008": {
+            "median": 2.0,
+            "p25": 1.0,
+            "p75": 3.0,
+            "p05": 1.0,
+            "p95": 8.0
+          },
+          "2009": {
+            "median": 2.0,
+            "p25": 1.0,
+            "p75": 3.0,
+            "p05": 1.0,
+            "p95": 6.0
+          },
+          "2010": {
+            "median": 1.0,
+            "p25": 1.0,
+            "p75": 2.0,
+            "p05": 1.0,
+            "p95": 5.0
+          }
+        },
+        "flags": []
+      },
+      "previous": {
+        "by_year": {
+          "2008": {
+            "median": 0.0,
+            "p25": 0.0,
+            "p75": 0.0,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "2009": {
+            "median": 0.0,
+            "p25": 0.0,
+            "p75": 1.0,
+            "p05": 0.0,
+            "p95": 1.0
+          },
+          "2010": {
+            "median": 1.0,
+            "p25": 0.0,
+            "p75": 2.0,
+            "p05": 0.0,
+            "p95": 3.0
+          }
+        },
+        "flags": []
+      },
+      "emp.var.rate": {
+        "by_year": {
+          "2008": {
+            "median": 1.4,
+            "p25": 1.1,
+            "p75": 1.4,
+            "p05": -0.1,
+            "p95": 1.4
+          },
+          "2009": {
+            "median": -1.8,
+            "p25": -2.9,
+            "p75": -1.8,
+            "p05": -3.4,
+            "p95": -1.8
+          },
+          "2010": {
+            "median": -1.7,
+            "p25": -1.8,
+            "p75": -1.1,
+            "p05": -1.8,
+            "p95": -1.1
+          }
+        },
+        "flags": []
+      },
+      "cons.price.idx": {
+        "by_year": {
+          "2008": {
+            "median": 93.918,
+            "p25": 93.444,
+            "p75": 93.994,
+            "p05": 93.2,
+            "p95": 94.465
+          },
+          "2009": {
+            "median": 92.893,
+            "p25": 92.893,
+            "p75": 92.963,
+            "p05": 92.201,
+            "p95": 93.075
+          },
+          "2010": {
+            "median": 94.055,
+            "p25": 93.876,
+            "p75": 94.215,
+            "p05": 93.369,
+            "p95": 94.767
+          }
+        },
+        "flags": [
+          "timestamp_proxy_suspect"
+        ]
+      },
+      "cons.conf.idx": {
+        "by_year": {
+          "2008": {
+            "median": -41.8,
+            "p25": -42.0,
+            "p75": -36.4,
+            "p05": -42.7,
+            "p95": -36.1
+          },
+          "2009": {
+            "median": -46.2,
+            "p25": -46.2,
+            "p75": -40.8,
+            "p05": -47.1,
+            "p95": -29.8
+          },
+          "2010": {
+            "median": -39.8,
+            "p25": -40.3,
+            "p75": -37.5,
+            "p05": -50.8,
+            "p95": -34.6
+          }
+        },
+        "flags": []
+      },
+      "euribor3m": {
+        "by_year": {
+          "2008": {
+            "median": 4.958,
+            "p25": 4.857,
+            "p75": 4.963,
+            "p05": 4.076,
+            "p95": 4.967
+          },
+          "2009": {
+            "median": 1.291,
+            "p25": 1.25,
+            "p75": 1.354,
+            "p05": 0.722,
+            "p95": 1.445
+          },
+          "2010": {
+            "median": 0.846,
+            "p25": 0.682,
+            "p75": 0.898,
+            "p05": 0.64,
+            "p95": 1.039
+          }
+        },
+        "flags": []
+      },
+      "nr.employed": {
+        "by_year": {
+          "2008": {
+            "median": 5228.1,
+            "p25": 5191.0,
+            "p75": 5228.1,
+            "p05": 5191.0,
+            "p95": 5228.1
+          },
+          "2009": {
+            "median": 5099.1,
+            "p25": 5076.2,
+            "p75": 5099.1,
+            "p05": 5017.5,
+            "p95": 5099.1
+          },
+          "2010": {
+            "median": 4991.6,
+            "p25": 4963.6,
+            "p75": 5008.7,
+            "p05": 4963.6,
+            "p95": 5008.7
+          }
+        },
+        "flags": [
+          "zero_overlap_drift"
+        ]
+      },
+      "pdays_valid": {
+        "by_year": {
+          "2008": {
+            "median": 4.0,
+            "p25": 3.0,
+            "p75": 6.0,
+            "p05": 0.7000000000000002,
+            "p95": 6.0
+          },
+          "2009": {
+            "median": 4.0,
+            "p25": 3.0,
+            "p75": 6.0,
+            "p05": 2.0,
+            "p95": 12.0
+          },
+          "2010": {
+            "median": 6.0,
+            "p25": 3.0,
+            "p75": 9.0,
+            "p05": 3.0,
+            "p95": 15.0
+          }
+        },
+        "flags": []
+      }
+    }
+  },
+  "noise": {
+    "n_groups": 36170,
+    "n_conflicting_groups": 222,
+    "rows_in_conflicting_groups": 511,
+    "share_conflicting_groups_within_one_month": 1.0,
+    "empirical_bayes_accuracy_ceiling": 0.9940242176442837
+  }
+}

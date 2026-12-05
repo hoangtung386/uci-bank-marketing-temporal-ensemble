@@ -1,0 +1,82 @@
+[build-system]
+requires = ["hatchling>=1.25.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "bank-sota"
+version = "0.1.0"
+description = "Calibrated cross-paradigm heterogeneous ensemble study on UCI Bank Marketing under temporal drift"
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+license = { text = "MIT" }
+dependencies = [
+  "numpy==2.5.5",
+  "pandas==3.1.2",
+  "scikit-learn==1.9.1",
+  "scipy==1.18.1",
+  "pyarrow==26.0.1",
+  "typer==0.29.3",
+  "matplotlib==3.11.2",
+]
+
+[project.optional-dependencies]
+gbdt = [
+  "lightgbm==4.7.0",
+  "xgboost==3.4.1",
+]
+deep = [
+  "torch==2.11.0",
+  "tabm==0.0.3",
+  "pytabkit==1.8.0",
+  "rtdl-num-embeddings==0.0.12",
+  "einops==0.8.2",
+]
+foundation = [
+  "tabpfn==10.3.0",
+  "tabicl==2.2.1",
+]
+
+[project.scripts]
+bank-sota = "bank_sota.cli:app"
+
+[dependency-groups]
+dev = [
+  "pytest==9.2.0",
+  "ruff==0.17.6",
+]
+
+# torch wheels for CUDA 12.8 come from the PyTorch index. Only torch is resolved from it.
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu128" }
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/bank_sota"]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "W", "F", "I", "B", "UP", "NPY", "PT", "SIM"]
+ignore = ["E501"]
+
+[tool.ruff.lint.per-file-ignores]
+"src/bank_sota/cli.py" = ["B008"]  # typer.Option defaults are the idiomatic pattern
+
+[tool.ruff.lint.isort]
+known-first-party = ["bank_sota"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-ra -q --strict-markers"
+markers = [
+  "slow: end-to-end model training (LightGBM/XGBoost)",
+  "leakage: leakage guards that must pass before results are exported",
+]

@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\caption{Out-of-time 2010 test results (Protocol 1, stage T2, Setting A).}
+\label{tab:t2_test}
+\begin{tabular}{lccccc}
+\toprule
+Model & PR-AUC & ROC-AUC & Brier & ECE & Lift@10\% \\
+\midrule
+lightgbm & 0.6871 & 0.6750 & 0.2857 & 0.2459 & 1.5269 \\
+xgboost & 0.6991 & 0.6882 & 0.2678 & 0.2141 & \textbf{1.5735} \\
+spline\_logreg & 0.6959 & 0.6838 & 0.2493 & 0.1630 & 1.5642 \\
+ges & 0.7012 & 0.6868 & 0.2694 & 0.2170 & 1.5269 \\
+stack & \textbf{0.7022} & \textbf{0.6888} & 0.2661 & 0.2116 & 1.5363 \\
+blend & 0.7012 & 0.6868 & 0.2694 & 0.2170 & 1.5269 \\
+blend\_tscaled & 0.7012 & 0.6868 & \textbf{0.2438} & \textbf{0.1197} & 1.5269 \\
+blend\_tscaled\_em & 0.7012 & 0.6868 & 0.4073 & 0.4054 & 1.5269 \\
+\bottomrule
+\end{tabular}
+\end{table}

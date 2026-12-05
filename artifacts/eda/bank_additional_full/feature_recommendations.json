@@ -1,0 +1,76 @@
+{
+  "numeric": {
+    "age": [],
+    "campaign": [
+      "NEEDS_LOG1P_OR_QUANTILE"
+    ],
+    "pdays_valid": [
+      "NEEDS_LOG1P_OR_QUANTILE",
+      "CATEGORIZE_OR_QUANTILE_SEPARATE_INDICATOR"
+    ],
+    "previous": [
+      "NEEDS_LOG1P_OR_QUANTILE"
+    ],
+    "emp.var.rate": [],
+    "cons.price.idx": [],
+    "cons.conf.idx": [],
+    "euribor3m": [],
+    "nr.employed": []
+  },
+  "categorical": {
+    "job": [
+      "KEEP_RARE_LEVEL_DO_NOT_MERGE",
+      "KEEP_UNKNOWN_LEVEL_AND_FLAG"
+    ],
+    "marital": [
+      "KEEP_UNKNOWN_LEVEL_AND_FLAG"
+    ],
+    "education": [
+      "NEEDS_SMOOTHED_TE_OR_RARE_BIN",
+      "KEEP_UNKNOWN_LEVEL_AND_FLAG"
+    ],
+    "default": [
+      "NEEDS_SMOOTHED_TE_OR_RARE_BIN",
+      "KEEP_UNKNOWN_LEVEL_AND_FLAG"
+    ],
+    "housing": [
+      "KEEP_UNKNOWN_LEVEL_AND_FLAG"
+    ],
+    "loan": [
+      "KEEP_UNKNOWN_LEVEL_AND_FLAG"
+    ],
+    "contact": [],
+    "month": [
+      "NEEDS_SMOOTHED_TE_OR_RARE_BIN",
+      "KEEP_RARE_LEVEL_DO_NOT_MERGE"
+    ],
+    "day_of_week": [],
+    "poutcome": []
+  },
+  "interactions": [
+    [
+      "poutcome",
+      "contact"
+    ],
+    [
+      "job",
+      "age_group"
+    ],
+    [
+      "campaign_bin",
+      "previous_bin"
+    ],
+    [
+      "euribor_regime",
+      "poutcome"
+    ]
+  ],
+  "drift": {
+    "cons.price.idx": [
+      "timestamp_proxy_suspect"
+    ],
+    "nr.employed": [
+      "zero_overlap_drift"
+    ]
+  }
+}
